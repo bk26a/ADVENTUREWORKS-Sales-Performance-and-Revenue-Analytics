@@ -12,9 +12,13 @@ The project features five interactive Power BI dashboard pages that support data
 
 Key Business Objectives
 •	Analyze overall sales performance and revenue growth.
+
 •	Identify top-performing and underperforming products.
+
 •	Understand customer behaviour and segmentation.
+
 •	Evaluate geographical sales performance.
+
 •	Measure reseller performance and revenue contribution.
 
 2. Dataset
