@@ -81,33 +81,43 @@ Step 6 – Business Insights and Recommendations
 Analyzed dashboard results to identify revenue drivers, performance gaps, customer segments and potential business growth opportunities.
 
 6. Power BI Dashboards
+
 Page 1 – Executive Sales Overview
 •	Total sales, orders and customers
 •	Average order value
 •	Monthly and yearly sales trends
 •	Year-over-year sales comparison
+![Executive Summary](Dashboard%20Screenshots/Executive%20Summary.PNG)
 
 Page 2 – Product Performance
 •	Sales by category and subcategory
 •	Top 10 and bottom 10 products
 •	Product revenue contribution
+![Product Performance](Dashboard%20Screenshots/Product%20Performance.PNG)
+
 Page 3 – Customer Insights
 •	Unique customer count
 •	Customer income segmentation
 •	Top customers by revenue
 •	Average revenue per customer
 •	Customer geographical distribution
+![Customer Insights](Dashboard%20Screenshots/Customer%20Insights.PNG)
+
 Page 4 – Geographical Analysis
 •	Sales by country
 •	Sales by region
 •	Sales by territory
 •	Geographical revenue distribution
+![Geographical Analysis](Dashboard%20Screenshots/Geographical%20Analysis.PNG)
+
 Page 5 – Reseller Performance
 •	Total reseller sales
 •	Top-performing resellers
 •	Reseller contribution percentage
 •	Reseller geographical distribution
 •	Reseller performance comparison
+![Reseller Performance](Dashboard%20Screenshots/Reseller%20Performance.PNG)
+
 
 7. Results and Key Business Insights
 Key Performance Indicator	Result
@@ -140,24 +150,43 @@ Key Findings
 •	Implement regular KPI monitoring and data quality validation.
 
 9. Repository Structure
-AdventureWorks-Sales-Analytics/
+## Repository Structure
+```
+AdventureWorks-Sales-Analytics-PowerBI/
 │
-├── README.md
-├── Problem Satement.docx
-├── AdventureWorks_Portfolio_Detailed_Report.pdf
-├── AdventureWorks_Portfolio_PPT.pptx
-├── Sales Analysis DB2025.pbix
+├── Dashboard Screenshots/
+│   ├── Executive Summary.PNG
+│   ├── Product Performance.PNG
+│   ├── Customer Insights.PNG
+│   ├── Geographical Analysis.PNG
+│   └── Reseller Performance.PNG
 │
-├── DimCurrency_Cleaned.sql
-├── DimCustomer_Cleaned.sql
-├── DimDate_Cleaned.sql
-├── DimEmployee_Cleaned.sql
-├── DimGeography_Cleaned.sql
-├── DimProduct_Cleaned.sql
-├── DimReseller_Cleaned.sql
-├── DimSalesTerritory_Cleaned.sql
-├── FactInternetSales_USD1.sql
-└── FactResellerSales_USD.sql
+├── Documentation/
+│   ├── AdventureWorks_Portfolio_Detailed_Report.pdf
+│   ├── AdventureWorks_Portfolio_PPT.pptx
+│   └── Problem Statement.docx
+│
+├── PowerBI/
+│   └── Sales Analysis DB2025.pbix
+│
+├── SQL/
+│   ├── Dimension_Tables/
+│   │   ├── DimCurrency_Cleaned.sql
+│   │   ├── DimCustomer_Cleaned.sql
+│   │   ├── DimDate_Cleaned.sql
+│   │   ├── DimEmployee_Cleaned.sql
+│   │   ├── DimGeography_Cleaned.sql
+│   │   ├── DimProduct_Cleaned.sql
+│   │   ├── DimReseller_Cleaned.sql
+│   │   └── DimSalesTerritory_Cleaned.sql
+│   │
+│   └── Fact_Tables/
+│       ├── FactInternetSales_USD1.sql
+│       └── FactResellerSales_USD.sql
+│
+└── README.md
+```
+
 File Type	Description
 SQL	Data extraction and preparation scripts
 PBIX	Interactive Power BI dashboard
