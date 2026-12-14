@@ -22,23 +22,38 @@ Key Business Objectives
 •	Measure reseller performance and revenue contribution.
 
 2. Dataset
+   
 Source: Microsoft AdventureWorksDW2025 Data Warehouse
 The dataset contains historical sales transactions, customer information, product details, reseller information and geographical data.
+
 Fact Tables
+
 •	FactInternetSales
+
 •	FactResellerSales
+
 Dimension Tables
+
 •	DimCustomer
+
 •	DimProduct
+
 •	DimDate
+
 •	DimGeography
+
 •	DimReseller
+
 •	DimSalesTerritory
+
 •	DimCurrency
+
 •	DimEmployee
+
 The data model uses two sales fact tables connected to relevant dimension tables through a fact constellation schema.
 
-3. Tools and Technologies
+4. Tools and Technologies
+   
 Tool	Purpose
 Microsoft SQL Server	Data extraction, querying and analysis
 Microsoft Excel	Preliminary analysis and data validation
@@ -47,7 +62,7 @@ DAX	Business measures and KPI calculations
 Microsoft Power BI	Data modelling and interactive visualization
 GitHub	Project documentation and version control
 
-4. Project Workflow
+6. Project Workflow
    
 Step 1 – Data Extraction
 •	Explored the AdventureWorksDW2025 database.
@@ -66,17 +81,29 @@ Step 3 – Data Modelling
 •	Validated relationships and filter behaviour.
 
 Step 4 – DAX Calculations
+
 Developed business measures and KPIs, including:
+
 •	Total Sales
+
 •	Total Orders
+
 •	Total Customers
+
 •	Total Internet Sales
+
 •	Total Reseller Sales
+
 •	Average Order Value
+
 •	Average Revenue per Customer
+
 •	Product Contribution %
+
 •	Customer Contribution %
+
 •	Reseller Contribution %
+
 •	Year-over-Year Sales Performance
 
 Step 5 – Dashboard Development
@@ -146,37 +173,37 @@ Page 5 – Reseller Performance
 ![Reseller Performance](Dashboard%20Screenshots/Reseller%20Performance.PNG)
 
 
-7. Results and Key Business Insights
-Key Performance Indicator	Result
-Total Revenue	$114.60M
-Total Orders	31,455
-Total Customers	Approximately 18.48K
-Average Order Value	$3,643.24
-Internet Sales	$31.06M
-Reseller Sales	$83.54M
-Reseller Contribution	72.90%
-Bikes Revenue Contribution	86.14%
-Highest Sales Year	2013
-Leading Sales Country	United States
-Leading Sales Territory	North America
-Key Findings
+7. Key Business Insights
+   
 •	Bikes account for approximately 86.14% of overall revenue, indicating significant product concentration.
+
 •	Road Bikes are the highest revenue-generating product subcategory.
+
 •	Resellers contribute 72.90% of total revenue, making them the primary sales channel.
+
 •	North America is the highest-performing sales territory.
+
 •	Middle-income customers represent the largest customer segment.
+
 •	2013 recorded the highest annual sales among the displayed years.
 
-8. Business Recommendations
+9. Business Recommendations
+    
 •	Prioritize inventory availability for high-performing products.
+
 •	Increase cross-selling opportunities through accessories and complementary products.
+
 •	Develop targeted marketing campaigns based on customer segmentation.
+
 •	Evaluate expansion opportunities in lower-performing geographical markets.
+
 •	Strengthen relationships with high-performing resellers.
+
 •	Diversify revenue by developing the direct internet sales channel.
+
 •	Implement regular KPI monitoring and data quality validation.
 
-9. Repository Structure
+11. Repository Structure
 ## Repository Structure
 ```
 AdventureWorks-Sales-Analytics-PowerBI/
@@ -214,12 +241,6 @@ AdventureWorks-Sales-Analytics-PowerBI/
 └── README.md
 ```
 
-File Type	Description
-SQL	Data extraction and preparation scripts
-PBIX	Interactive Power BI dashboard
-PDF	Detailed project report
-PPTX	Project portfolio presentation
-DOCX	Business problem statement
 
 10. How to Run This Project
 Prerequisites
@@ -233,27 +254,43 @@ Prerequisites
 •	Microsoft Power BI Desktop
 
 Instructions
+
 1.	Clone or download this GitHub repository.
-2.	Restore the AdventureWorksDW2025 database in SQL Server.
-3.	Open the SQL scripts using SQL Server Management Studio.
-4.	Review and execute the scripts in dependency order.
-5.	Open Sales Analysis DB2025.pbix in Power BI Desktop.
-6.	Update the database connection through Data Source Settings if required.
-7.	Refresh the dataset.
-8.	Explore the interactive dashboards using the available filters and slicers.
+   
+3.	Restore the AdventureWorksDW2025 database in SQL Server.
+   
+5.	Open the SQL scripts using SQL Server Management Studio.
+   
+7.	Review and execute the scripts in dependency order.
+   
+9.	Open Sales Analysis DB2025.pbix in Power BI Desktop.
+    
+11.	Update the database connection through Data Source Settings if required.
+    
+13.	Refresh the dataset.
+    
+15.	Explore the interactive dashboards using the available filters and slicers.
+    
 The existing PBIX file can also be opened to explore the report without refreshing if its imported data is available.
 
-10. Project Deliverables
+17. Project Deliverables
+    
 •	Interactive Power BI Dashboard
+
 •	Detailed Project Report
+
 •	Project Presentation
+
 •	Business Problem Statement
 
-11. Skills Demonstrated
+19. Skills Demonstrated
+    
 SQL Data Cleaning ETL Power Query Data Modelling DAX Power BI Data Visualization Business Intelligence Data Validation Business Storytelling
 
-12. Conclusion
+21. Conclusion
+    
 This project demonstrates the complete data analytics lifecycle, from database extraction and data preparation to dimensional modelling, KPI development and interactive dashboard visualization.
+
 The analysis provides actionable insights into sales performance, customer behaviour, product demand, geographical distribution and reseller contributions, demonstrating how business intelligence can support strategic decision-making.
 
 
