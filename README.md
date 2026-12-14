@@ -1,4 +1,5 @@
-# Data-Analyst-Portfolio
+AdventureWorks-Sales-Analytics-PowerBI
+
 Data Analytics Projects done by Barath Karthikeyan
 
 AdventureWorks – Sales Performance & Revenue Analytics
