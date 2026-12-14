@@ -219,10 +219,15 @@ DOCX	Business problem statement
 
 10. How to Run This Project
 Prerequisites
+
 •	Microsoft SQL Server
+
 •	SQL Server Management Studio (SSMS)
+
 •	AdventureWorksDW2025 database
+
 •	Microsoft Power BI Desktop
+
 Instructions
 1.	Clone or download this GitHub repository.
 2.	Restore the AdventureWorksDW2025 database in SQL Server.
