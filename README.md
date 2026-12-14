@@ -83,6 +83,7 @@ Analyzed dashboard results to identify revenue drivers, performance gaps, custom
 6. Power BI Dashboards
 
 Page 1 – Executive Sales Overview
+
 •	Total sales, orders and customers
 
 •	Average order value
@@ -94,6 +95,7 @@ Page 1 – Executive Sales Overview
 ![Executive Summary](Dashboard%20Screenshots/Executive%20Summary.PNG)
 
 Page 2 – Product Performance
+
 •	Sales by category and subcategory
 
 •	Top 10 and bottom 10 products
@@ -102,6 +104,7 @@ Page 2 – Product Performance
 ![Product Performance](Dashboard%20Screenshots/Product%20Performance.PNG)
 
 Page 3 – Customer Insights
+
 •	Unique customer count
 
 •	Customer income segmentation
@@ -114,6 +117,7 @@ Page 3 – Customer Insights
 ![Customer Insights](Dashboard%20Screenshots/Customer%20Insights.PNG)
 
 Page 4 – Geographical Analysis
+
 •	Sales by country
 
 •	Sales by region
@@ -124,6 +128,7 @@ Page 4 – Geographical Analysis
 ![Geographical Analysis](Dashboard%20Screenshots/Geographical%20Analysis.PNG)
 
 Page 5 – Reseller Performance
+
 •	Total reseller sales
 
 •	Top-performing resellers
