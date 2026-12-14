@@ -44,6 +44,7 @@ Microsoft Power BI	Data modelling and interactive visualization
 GitHub	Project documentation and version control
 
 4. Project Workflow
+   
 Step 1 – Data Extraction
 •	Explored the AdventureWorksDW2025 database.
 •	Extracted relevant fact and dimension tables using SQL.
