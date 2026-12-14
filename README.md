@@ -6,6 +6,7 @@ AdventureWorks – Sales Performance & Revenue Analytics
 
 An end-to-end Data Analytics and Business Intelligence project using SQL Server, Power Query, DAX and Power BI to transform historical sales data into actionable business insights.
 
+
 1. Project Overview
 This project analyzes historical sales data from the AdventureWorksDW2025 data warehouse to evaluate business performance, identify revenue trends, understand customer purchasing behaviour and explore business growth opportunities.
 The project features five interactive Power BI dashboard pages that support data-driven decision-making.
@@ -20,6 +21,7 @@ Key Business Objectives
 •	Evaluate geographical sales performance.
 
 •	Measure reseller performance and revenue contribution.
+
 
 2. Dataset
    
@@ -52,7 +54,8 @@ Dimension Tables
 
 The data model uses two sales fact tables connected to relevant dimension tables through a fact constellation schema.
 
-4. Tools and Technologies
+
+3. Tools and Technologies
    
 Tool	Purpose
 Microsoft SQL Server	Data extraction, querying and analysis
@@ -62,7 +65,8 @@ DAX	Business measures and KPI calculations
 Microsoft Power BI	Data modelling and interactive visualization
 GitHub	Project documentation and version control
 
-6. Project Workflow
+
+4. Project Workflow
    
 Step 1 – Data Extraction
 •	Explored the AdventureWorksDW2025 database.
@@ -111,6 +115,7 @@ Designed five interactive Power BI dashboard pages with KPI cards, charts, geogr
 
 Step 6 – Business Insights and Recommendations
 Analyzed dashboard results to identify revenue drivers, performance gaps, customer segments and potential business growth opportunities.
+
 
 6. Power BI Dashboards
 
@@ -173,7 +178,8 @@ Page 5 – Reseller Performance
 ![Reseller Performance](Dashboard%20Screenshots/Reseller%20Performance.PNG)
 
 
-7. Key Business Insights
+
+5. Key Business Insights
    
 •	Bikes account for approximately 86.14% of overall revenue, indicating significant product concentration.
 
@@ -186,6 +192,7 @@ Page 5 – Reseller Performance
 •	Middle-income customers represent the largest customer segment.
 
 •	2013 recorded the highest annual sales among the displayed years.
+
 
 9. Business Recommendations
     
@@ -203,7 +210,9 @@ Page 5 – Reseller Performance
 
 •	Implement regular KPI monitoring and data quality validation.
 
-11. Repository Structure
+
+6. Repository Structure
+   
 ## Repository Structure
 ```
 AdventureWorks-Sales-Analytics-PowerBI/
@@ -242,7 +251,7 @@ AdventureWorks-Sales-Analytics-PowerBI/
 ```
 
 
-10. How to Run This Project
+7. How to Run This Project
 Prerequisites
 
 •	Microsoft SQL Server
@@ -257,23 +266,24 @@ Instructions
 
 1.	Clone or download this GitHub repository.
    
-3.	Restore the AdventureWorksDW2025 database in SQL Server.
+2.	Restore the AdventureWorksDW2025 database in SQL Server.
    
-5.	Open the SQL scripts using SQL Server Management Studio.
+3.	Open the SQL scripts using SQL Server Management Studio.
    
-7.	Review and execute the scripts in dependency order.
+4.	Review and execute the scripts in dependency order.
    
-9.	Open Sales Analysis DB2025.pbix in Power BI Desktop.
+5.	Open Sales Analysis DB2025.pbix in Power BI Desktop.
     
-11.	Update the database connection through Data Source Settings if required.
+6.	Update the database connection through Data Source Settings if required.
     
-13.	Refresh the dataset.
+7.	Refresh the dataset.
     
-15.	Explore the interactive dashboards using the available filters and slicers.
+8.	Explore the interactive dashboards using the available filters and slicers.
     
 The existing PBIX file can also be opened to explore the report without refreshing if its imported data is available.
 
-17. Project Deliverables
+
+8. Project Deliverables
     
 •	Interactive Power BI Dashboard
 
@@ -283,11 +293,27 @@ The existing PBIX file can also be opened to explore the report without refreshi
 
 •	Business Problem Statement
 
-19. Skills Demonstrated
-    
-SQL Data Cleaning ETL Power Query Data Modelling DAX Power BI Data Visualization Business Intelligence Data Validation Business Storytelling
 
-21. Conclusion
+9. Skills Demonstrated
+    
+SQL Data Cleaning 
+
+ETL Power Query 
+
+Data Modelling 
+
+DAX 
+
+Power BI Data Visualization 
+
+Business Intelligence 
+
+Data Validation 
+
+Business Storytelling
+
+
+10. Conclusion
     
 This project demonstrates the complete data analytics lifecycle, from database extraction and data preparation to dimensional modelling, KPI development and interactive dashboard visualization.
 
@@ -295,7 +321,9 @@ The analysis provides actionable insights into sales performance, customer behav
 
 
 Author
+
 Barath Karthikeyan
+
 Data Analyst | SQL | Power BI | Business Intelligence
 ________________________________________
 If you find this project useful, consider giving this repository a star.
