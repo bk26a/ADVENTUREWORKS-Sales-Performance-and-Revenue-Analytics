@@ -47,15 +47,18 @@ Step 1 – Data Extraction
 •	Explored the AdventureWorksDW2025 database.
 •	Extracted relevant fact and dimension tables using SQL.
 •	Prepared data for further analysis.
+
 Step 2 – Data Cleaning and Transformation
 •	Reviewed data quality and missing values.
 •	Standardized column names and data types.
 •	Prepared sales values in USD for consistent reporting.
 •	Transformed and organized data using Power Query.
+
 Step 3 – Data Modelling
 •	Established relationships between fact and dimension tables.
 •	Created a dimensional data model to support multi-level analysis.
 •	Validated relationships and filter behaviour.
+
 Step 4 – DAX Calculations
 Developed business measures and KPIs, including:
 •	Total Sales
@@ -69,12 +72,14 @@ Developed business measures and KPIs, including:
 •	Customer Contribution %
 •	Reseller Contribution %
 •	Year-over-Year Sales Performance
+
 Step 5 – Dashboard Development
 Designed five interactive Power BI dashboard pages with KPI cards, charts, geographical maps, slicers and business performance indicators.
+
 Step 6 – Business Insights and Recommendations
 Analyzed dashboard results to identify revenue drivers, performance gaps, customer segments and potential business growth opportunities.
 
-5. Power BI Dashboards
+6. Power BI Dashboards
 Page 1 – Executive Sales Overview
 •	Total sales, orders and customers
 •	Average order value
