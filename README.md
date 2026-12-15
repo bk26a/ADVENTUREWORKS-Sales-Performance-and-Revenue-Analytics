@@ -320,10 +320,9 @@ This project demonstrates the complete data analytics lifecycle, from database e
 The analysis provides actionable insights into sales performance, customer behaviour, product demand, geographical distribution and reseller contributions, demonstrating how business intelligence can support strategic decision-making.
 
 
+
 Author
-
 Barath Karthikeyan
-
 Data Analyst | SQL | Power BI | Business Intelligence
 ________________________________________
 If you find this project useful, consider giving this repository a star.
