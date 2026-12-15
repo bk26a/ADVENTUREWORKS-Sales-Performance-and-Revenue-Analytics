@@ -321,8 +321,10 @@ The analysis provides actionable insights into sales performance, customer behav
 
 
 
-Author
+Author   
+
 Barath Karthikeyan
+
 Data Analyst | SQL | Power BI | Business Intelligence
 ________________________________________
 If you find this project useful, consider giving this repository a star.
